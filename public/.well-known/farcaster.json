@@ -8,9 +8,9 @@
     "version": "1",
     "name": "SubTracker",
     "iconUrl": "https://subtracker.miniapp/icon.png",
-    "homeUrl": "https://subtracker.miniapp",
+    "homeUrl": "https://app-12a5c314-4gfa.vercel.app",
     "splashImageUrl": "https://subtracker.miniapp/splash.png",
     "splashBackgroundColor": "#0a0b0d",
-    "webhookUrl": "https://api.subtracker.miniapp/webhook"
+    "webhookUrl": "https://app-12a5c314-4gfa.vercel.app/api/webhook"
   }
 }
